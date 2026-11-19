@@ -1,14 +1,14 @@
 # Kunal Yadav
 
-**Technical SEO and SEO automation · Mumbai, India**
+**Automation and AI-search tools · Mumbai, India**
 
-I work on search visibility for websites and build tools that do the repetitive checking: audits, monitoring and reports.
+I build tools that automate repetitive website work: audits, monitoring and reports.
 
 ## Featured project
 
 ### [AI Search Visibility Auditor](https://github.com/kunal-martech/ai-search-visibility-auditor)
 
-Audits websites for search basics and AI-search readiness (ChatGPT search, Claude, Perplexity and Google's AI answers).
+Checks whether websites can be found and read by search engines and AI assistants (ChatGPT search, Claude, Perplexity and Google's AI answers).
 
 - Sends a live request as each AI search crawler, catching sites whose robots.txt allows a crawler while the firewall blocks it
 - Reads robots.txt the way Google does (RFC 9309) and separates AI search crawlers from training crawlers, following each vendor's documentation
@@ -18,16 +18,15 @@ Audits websites for search basics and AI-search readiness (ChatGPT search, Claud
 
 ## What I work on
 
-- Technical SEO audits: crawlability, indexability, robots.txt, sitemaps, structured data
-- AI-search readiness (GEO)
-- Keyword research, on-page optimisation and content briefs
+- Website audits: crawlability, indexability, robots.txt, sitemaps, structured data
+- AI-search visibility: how ChatGPT, Claude, Perplexity and Google's AI answers read a site
 - Automation: Python scripts (built with AI coding assistance), n8n workflows, scheduled monitoring
 
 ## Tools
 
-Google Search Console · Google Analytics · Python · n8n · Excel
+Python · n8n · Google Search Console · Google Analytics · Excel
 
 ## Contact
 
-Open to technical SEO and SEO automation roles, remote or abroad.
+Open to remote roles and roles abroad.
 [LinkedIn](https://www.linkedin.com/in/kunalop)
