@@ -15,7 +15,7 @@ I make simple tools that do the boring website checks for you, so you can spend 
 
 Shows whether a website can be found on Google and in AI assistants like ChatGPT, Perplexity and Claude, and what to fix if it can't.
 
-<a href="https://github.com/kunal-martech/ai-search-visibility-auditor"><img src="https://raw.githubusercontent.com/kawakicodes/ai-search-visibility-auditor/main/docs/overview.png" alt="The auditor's results screen: five websites with Google and AI-search scores and their top issues" width="720"></a>
+<a href="https://github.com/kunal-martech/ai-search-visibility-auditor"><img src="https://raw.githubusercontent.com/kunal-martech/ai-search-visibility-auditor/main/docs/overview.png" alt="The auditor's results screen: five websites with Google and AI-search scores and their top issues" width="720"></a>
 
 - Paste in a list of websites and get two scores out of 100 for each, with every problem explained and a "what to do" next to it
 - Spots hidden blocks, such as a website's security settings quietly stopping ChatGPT or Perplexity from reading it
