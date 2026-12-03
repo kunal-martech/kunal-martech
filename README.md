@@ -38,6 +38,13 @@ See how page titles and descriptions will look in Google before you publish them
 - **Raised a 494-page law-firm client site from an average score of 62 to 98**, cutting likely cut-off titles from 115 to 1 and missing descriptions from 494 to 0, by checking every rewritten title and description with this tool before delivery
 - **Checks 3,000 pages in under a second**, entirely in the browser, so client data never leaves the computer
 
+### [Sitemap Submitter](https://github.com/kunal-martech/sitemap-submitter)
+
+Keeps every client's sitemap healthy and in Google: one command checks all client sitemaps, tells Google about new or changed ones, shows which pages were added or removed, and checks whether new pages are actually indexed.
+
+- **Checked 23 client websites and about 241,000 pages in 88 seconds**, by reading each sitemap the way search engines do, on your own computer
+- **Submitted 18 new or changed sitemaps in its first week and skipped every unchanged one**, by remembering each sitemap's pages and submitting only real changes
+
 ## What I can help with
 
 - **Website health checks:** can Google and AI assistants actually find and read your site?
