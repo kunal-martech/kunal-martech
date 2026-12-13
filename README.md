@@ -45,11 +45,18 @@ Keeps every client's sitemap healthy and in Google: one command checks all clien
 - **Checked 23 client websites and about 241,000 pages in 88 seconds**, by reading each sitemap the way search engines do, on your own computer
 - **Submitted 18 new or changed sitemaps in its first week and skipped every unchanged one**, by remembering each sitemap's pages and submitting only real changes
 
+### [Product case study](https://github.com/kunal-martech/product-case-study)
+
+How I found a problem agencies couldn't see, shipped a tool that solves it, and decided what to fix first: requirements, prioritisation, decision log, metrics and roadmap.
+
+- **Turned about 100 review findings into a release with every critical and high issue closed**, by triaging on "does this give the user a wrong answer?" before anything cosmetic
+
 ## What I can help with
 
 - **Website health checks:** can Google and AI assistants actually find and read your site?
 - **Showing up in AI answers:** ChatGPT, Perplexity and Google's AI Overviews
 - **Automating repetitive marketing work:** reports, checks and alerts that run on their own
+- **Product thinking:** framing the user's problem, deciding what to build and what to cut, and measuring whether it worked
 
 ## Tools I use
 
