@@ -51,6 +51,12 @@ How I found a problem agencies couldn't see, shipped a tool that solves it, and 
 
 - **Turned about 100 review findings into a release with every critical and high issue closed**, by triaging on "does this give the user a wrong answer?" before anything cosmetic
 
+### [Marketing AI Agents](https://github.com/kunal-martech/marketing-ai-agents)
+
+Six Claude Code agents for agency work: a three-viewpoint tool tester, a proofreader, a devil's advocate, a Google Business Profile manager, an Indian legal reviewer and an on-brand blog image briefer.
+
+- **Found and helped close about 140 issues across three tools before they went public**, by reviewing each one as a customer, a developer and an accuracy checker
+
 ## What I can help with
 
 - **Website health checks:** can Google and AI assistants actually find and read your site?
