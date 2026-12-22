@@ -38,6 +38,12 @@ How I found a problem agencies couldn't see, shipped a tool that solves it, and 
 - **Turned about 100 review findings into a release with every critical and high issue closed**, by triaging on "does this give the user a wrong answer?" before anything cosmetic
 - **Stopped the product recommending the wrong sales leads**, after version 1 ranked a bot-protection page as the top prospect, by deciding that unreadable pages are refused, never scored
 
+### [Search Console product teardown](https://github.com/kunal-martech/search-console-product-teardown)
+
+A product teardown of Google Search Console for agencies that manage many client sites, with a feature proposal: jobs to be done, 8 friction points cited to Google's own documentation, a PRD, RICE prioritisation of 7 options, an A/B test design and a user-interview guide.
+
+- **Scored 7 candidate solutions with RICE and chose an "agency overview" feature**, by grounding every friction point in Google's public documentation (16 sources checked) and labelling every estimate as an assumption
+
 ## More projects
 
 ### [Snippet Checker](https://github.com/kunal-martech/snippet-checker) · [try it live](https://kunal-martech.github.io/snippet-checker/#demo)
@@ -47,6 +53,19 @@ See how page titles and descriptions will look in Google before you publish them
 - **Raised a 494-page professional-services client site from an average score of 62 to 98**, cutting likely cut-off titles from 115 to 1 and missing descriptions from 494 to 0, by checking every rewritten title and description with this tool before delivery
 - **Checks 3,000 pages in under a second**, entirely in the browser, by comparing descriptions with pre-built word sets, so client data never leaves the computer
 - **Closed all 6 high and 10 medium issues from an independent review**, by fixing each one and locking the fixes in with 33 automated tests
+
+### [Campaign Link Builder](https://github.com/kunal-martech/campaign-link-builder) · [try it live](https://kunal-martech.github.io/campaign-link-builder/)
+
+Builds tracking links (UTM tags) for a whole campaign from one spreadsheet and checks existing links, so every team names sources and mediums the same way and Google Analytics 4 sorts the traffic into the right channel.
+
+- **Builds or checks 10,000 links in about a tenth of a second, entirely in the browser**, measured on a laptop, by keeping all the logic in one small script with no server, so campaign data never leaves the computer
+- **Warns before a link lands in the wrong GA4 channel**, such as "email-blast" not counting as Email, by matching links against Google's published channel rules, backed by 58 automated tests
+
+### [Search Report Explainer](https://github.com/kunal-martech/search-report-explainer) · [try it live](https://kunal-martech.github.io/search-report-explainer/)
+
+Turns two Search Console exports (this period and last period) into a plain-English summary a client can read: what changed, the biggest winners and losers, and which pages or searches are close to page one.
+
+- **Turns a full Search Console export (1,000 searches and 1,000 pages per period) into a written summary in under 10 milliseconds**, measured on a laptop, by recomputing click-through rate and position from totals instead of averaging averages, backed by 51 automated tests
 
 ### [Sitemap Submitter](https://github.com/kunal-martech/sitemap-submitter)
 
