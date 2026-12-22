@@ -67,6 +67,13 @@ Lets AI assistants such as Claude use my campaign link builder, title and descri
 - **Made 4 existing tools usable by AI assistants with one install command**, by wrapping them in an MCP server that reuses the original code unchanged, backed by 55 automated tests
 - **Checks 1,000 titles and descriptions in about 76 milliseconds**, measured on a laptop, with read-only file access that refuses symlinks and files over 5 MB
 
+### [llms.txt Kit](https://github.com/kunal-martech/llms-txt-kit) · [try it live](https://kunal-martech.github.io/llms-txt-kit/)
+
+Checks and drafts llms.txt files, the proposed "map for AI assistants" file, against the latest spec (v2.1), with an honest note that no major AI system has confirmed using it yet.
+
+- **Drafts an llms.txt from a sitemap in one command**, by reading each page politely (2 at a time, obeying robots.txt) and grouping pages by section, for a person to edit
+- **Flags every spec error with a plain-English fix**, in the command line or a paste-only browser page that gives identical results, backed by 91 automated tests
+
 ### [Snippet Checker](https://github.com/kunal-martech/snippet-checker) · [try it live](https://kunal-martech.github.io/snippet-checker/#demo)
 
 See how page titles and descriptions will look in Google before you publish them. Drop in a spreadsheet; it measures every title in pixels, previews it like Google, and flags anything cut off, missing or duplicated.
