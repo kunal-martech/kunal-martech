@@ -53,6 +53,13 @@ A product plan for an LLM feature: an AI writer that turns a month of Search Con
 
 ## More projects
 
+### [Marketing Prompt Evals](https://github.com/kunal-martech/marketing-prompt-evals)
+
+Tests marketing prompts the way a product team tests features: run two prompt versions on the same cases, score them with rule checks and an AI judge, and see which one wins and whether the gap is real.
+
+- **Shows whether prompt B really beats prompt A**, with pass rates and 95% confidence ranges, by running each case several times and calling a result "inconclusive" when the ranges overlap, backed by 90 automated tests
+- **Catches answers that look fine but fail**, such as cut-off or empty outputs and ad headlines over 30 characters, by combining 8 rule checks with an AI judge that explains each score
+
 ### [Marketing Tools MCP server](https://github.com/kunal-martech/marketing-tools-mcp)
 
 Lets AI assistants such as Claude use my campaign link builder, title and description checker and search report explainer directly, through the Model Context Protocol.
