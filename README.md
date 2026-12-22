@@ -44,7 +44,21 @@ A product teardown of Google Search Console for agencies that manage many client
 
 - **Scored 7 candidate solutions with RICE and chose an "agency overview" feature**, by grounding every friction point in Google's public documentation (16 sources checked) and labelling every estimate as an assumption
 
+### [AI feature case study](https://github.com/kunal-martech/ai-feature-case-study)
+
+A product plan for an LLM feature: an AI writer that turns a month of Search Console and GA4 numbers into a client report, with a PRD, evals, guardrails, unit economics, launch metrics and a decision log. Nothing here is launched; every target is labelled as an assumption.
+
+- **Priced the feature at about $0.07 per approved report**, with a 6.2x stress case, by building a runnable cost model from per-token prices, retries and an AI judge
+- **Designed the feature so the AI never types a number**, by making it reference verified figures by ID and failing any draft with a raw digit, checked by an offline set of 60 test cases
+
 ## More projects
+
+### [Marketing Tools MCP server](https://github.com/kunal-martech/marketing-tools-mcp)
+
+Lets AI assistants such as Claude use my campaign link builder, title and description checker and search report explainer directly, through the Model Context Protocol.
+
+- **Made 4 existing tools usable by AI assistants with one install command**, by wrapping them in an MCP server that reuses the original code unchanged, backed by 55 automated tests
+- **Checks 1,000 titles and descriptions in about 76 milliseconds**, measured on a laptop, with read-only file access that refuses symlinks and files over 5 MB
 
 ### [Snippet Checker](https://github.com/kunal-martech/snippet-checker) · [try it live](https://kunal-martech.github.io/snippet-checker/#demo)
 
