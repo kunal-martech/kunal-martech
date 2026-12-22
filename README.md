@@ -59,7 +59,7 @@ See how page titles and descriptions will look in Google before you publish them
 Builds tracking links (UTM tags) for a whole campaign from one spreadsheet and checks existing links, so every team names sources and mediums the same way and Google Analytics 4 sorts the traffic into the right channel.
 
 - **Builds or checks 10,000 links in about a tenth of a second, entirely in the browser**, measured on a laptop, by keeping all the logic in one small script with no server, so campaign data never leaves the computer
-- **Warns before a link lands in the wrong GA4 channel**, such as "email-blast" not counting as Email, by matching links against Google's published channel rules, backed by 58 automated tests
+- **Warns before a link lands in the wrong GA4 channel**, such as "email-blast" not counting as Email, by matching links against Google's published channel rules, backed by 60 automated tests
 
 ### [Search Report Explainer](https://github.com/kunal-martech/search-report-explainer) · [try it live](https://kunal-martech.github.io/search-report-explainer/)
 
