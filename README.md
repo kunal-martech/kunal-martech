@@ -1,13 +1,13 @@
 # Hi, I'm Kunal 👋
 
-**I build tools that save marketers time · Mumbai, India**
+**Product-minded builder in marketing automation · Mumbai, India**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kunalop)
-![Open to remote roles](https://img.shields.io/badge/Open_to-remote_%26_abroad_roles-2ea44f?style=flat)
+![Open to APM roles](https://img.shields.io/badge/Open_to-APM_roles%2C_remote_%26_abroad-2ea44f?style=flat)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 
-I make simple tools that do the boring website checks for you, so you can spend your time on work that brings in clients.
+I spot repetitive work at a marketing agency, decide what to build and what to cut, ship small tools, and measure whether they worked. Start with the [product case study](https://github.com/kunal-martech/product-case-study) to see how I think.
 
 ## Featured project
 
@@ -25,9 +25,18 @@ Shows whether a website can be found on Google and in AI assistants like ChatGPT
 **Results**
 - **Caught 2 client websites silently blocking Perplexity's AI crawler** within the first week of monitoring 16 client sites, by building a daily monitor that knocks on the door as each AI search crawler instead of only reading the site's rules
 - **Cut a full visibility check of a client portfolio to one command**, covering 16 websites across 26 scored checks each, by building a tool that scores Google and AI-search readiness and explains what to fix
-- **Closed every critical and high defect from 2 independent review rounds**, locked in by 49 automated tests, by testing it as a first-time customer, a senior developer and an accuracy checker
+- **Closed every critical and high defect from 2 independent review rounds**, locked in by 54 automated tests, by testing it as a first-time customer, a senior developer and an accuracy checker
 
 Free to run on your own computer, built in Python with AI coding assistance.
+
+## Product thinking
+
+### [Product case study](https://github.com/kunal-martech/product-case-study)
+
+How I found a problem agencies couldn't see, shipped a tool that solves it, and decided what to fix first: requirements, prioritisation, decision log, metrics and roadmap.
+
+- **Turned about 100 review findings into a release with every critical and high issue closed**, by triaging on "does this give the user a wrong answer?" before anything cosmetic
+- **Stopped the product recommending the wrong sales leads**, after version 1 ranked a bot-protection page as the top prospect, by deciding that unreadable pages are refused, never scored
 
 ## More projects
 
@@ -35,8 +44,9 @@ Free to run on your own computer, built in Python with AI coding assistance.
 
 See how page titles and descriptions will look in Google before you publish them. Drop in a spreadsheet; it measures every title in pixels, previews it like Google, and flags anything cut off, missing or duplicated.
 
-- **Raised a 494-page law-firm client site from an average score of 62 to 98**, cutting likely cut-off titles from 115 to 1 and missing descriptions from 494 to 0, by checking every rewritten title and description with this tool before delivery
-- **Checks 3,000 pages in under a second**, entirely in the browser, so client data never leaves the computer
+- **Raised a 494-page professional-services client site from an average score of 62 to 98**, cutting likely cut-off titles from 115 to 1 and missing descriptions from 494 to 0, by checking every rewritten title and description with this tool before delivery
+- **Checks 3,000 pages in under a second**, entirely in the browser, by comparing descriptions with pre-built word sets, so client data never leaves the computer
+- **Closed all 6 high and 10 medium issues from an independent review**, by fixing each one and locking the fixes in with 33 automated tests
 
 ### [Sitemap Submitter](https://github.com/kunal-martech/sitemap-submitter)
 
@@ -44,30 +54,27 @@ Keeps every client's sitemap healthy and in Google: one command checks all clien
 
 - **Checked 23 client websites and about 241,000 pages in 88 seconds**, by reading each sitemap the way search engines do, on your own computer
 - **Submitted 18 new or changed sitemaps in its first week and skipped every unchanged one**, by remembering each sitemap's pages and submitting only real changes
-
-### [Product case study](https://github.com/kunal-martech/product-case-study)
-
-How I found a problem agencies couldn't see, shipped a tool that solves it, and decided what to fix first: requirements, prioritisation, decision log, metrics and roadmap.
-
-- **Turned about 100 review findings into a release with every critical and high issue closed**, by triaging on "does this give the user a wrong answer?" before anything cosmetic
+- **Found 6 real sitemap problems in its first week**, including outdated sitemap addresses, a deleted sitemap and fake last-modified dates, by checking every client sitemap in one run, backed by 54 automated tests
 
 ### [Marketing AI Agents](https://github.com/kunal-martech/marketing-ai-agents)
 
 Six Claude Code agents for agency work: a three-viewpoint tool tester, a proofreader, a devil's advocate, a Google Business Profile manager, an Indian legal reviewer and an on-brand blog image briefer.
 
-- **Found and helped close about 140 issues across three tools before they went public**, by reviewing each one as a customer, a developer and an accuracy checker
+- **Closed all 28 critical and high issues, out of about 100 logged, on the AI Search Visibility Auditor before it went public**, by reviewing it as a customer, a developer and an accuracy checker
 
-## What I can help with
+## What I do
 
-- **Website health checks:** can Google and AI assistants actually find and read your site?
-- **Showing up in AI answers:** ChatGPT, Perplexity and Google's AI Overviews
+- **Product thinking:** frame the user's problem, decide what to build and what to cut, and measure whether it worked
 - **Automating repetitive marketing work:** reports, checks and alerts that run on their own
-- **Product thinking:** framing the user's problem, deciding what to build and what to cut, and measuring whether it worked
+- **Website health checks:** can Google and AI assistants actually find and read a site?
+- **Showing up in AI answers:** ChatGPT, Perplexity and Google's AI Overviews
 
 ## Tools I use
 
-Python · n8n (no-code automation) · Google Search Console · Google Analytics · Excel
+Product: PRD, RICE, decision log, metrics, research plan
+
+Build: Python · n8n (no-code automation) · Google Search Console · Google Analytics · Excel
 
 ## Contact
 
-Open to remote roles and roles abroad. [Message me on LinkedIn](https://www.linkedin.com/in/kunalop).
+Open to Associate Product Manager roles, remote or abroad. [Message me on LinkedIn](https://www.linkedin.com/in/kunalop).
