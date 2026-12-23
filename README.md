@@ -67,6 +67,13 @@ Lets AI assistants such as Claude use my campaign link builder, title and descri
 - **Made 4 existing tools usable by AI assistants with one install command**, by wrapping them in an MCP server that reuses the original code unchanged, backed by 55 automated tests
 - **Checks 1,000 titles and descriptions in about 76 milliseconds**, measured on a laptop, with read-only file access that refuses symlinks and files over 5 MB
 
+### [AI Crawler Log Analyzer](https://github.com/kunal-martech/ai-crawler-log-analyzer)
+
+Reads a website's server logs and shows which AI crawlers visit (GPTBot, ClaudeBot, PerplexityBot and more), whether each visit is really from that company, and whether the site is accidentally blocking them.
+
+- **Separates real AI crawlers from fakes**, by checking each visitor against the official IP lists that 7 AI and search companies publish, with 16 crawlers checked against vendor docs and 74 automated tests
+- **Reads a 1-million-line log in about 16 to 36 seconds using about 20 to 31 MB of memory**, measured on a laptop, by reading line by line so large logs never fill memory
+
 ### [llms.txt Kit](https://github.com/kunal-martech/llms-txt-kit) · [try it live](https://kunal-martech.github.io/llms-txt-kit/)
 
 Checks and drafts llms.txt files, the proposed "map for AI assistants" file, against the latest spec (v2.1), with an honest note that no major AI system has confirmed using it yet.
