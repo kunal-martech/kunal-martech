@@ -67,6 +67,13 @@ Lets AI assistants such as Claude use my campaign link builder, title and descri
 - **Made 4 existing tools usable by AI assistants with one install command**, by wrapping them in an MCP server that reuses the original code unchanged, backed by 55 automated tests
 - **Checks 1,000 titles and descriptions in about 76 milliseconds**, measured on a laptop, with read-only file access that refuses symlinks and files over 5 MB
 
+### [AI Brand Tracker](https://github.com/kunal-martech/ai-brand-tracker)
+
+Asks an AI model the questions buyers ask in your category, several times each, and tracks how often your brand is mentioned versus competitors, where it ranks, and whether your website is cited, run after run.
+
+- **Reports a change only when it is bigger than the noise**, such as a sample drop from 73% to 33% mention rate over 15 answers correctly labelled "within noise", by putting 95% confidence ranges on every rate and comparing them between runs
+- **Tracks mention rate, first position, share of voice and citation rate per question**, in Markdown, CSV and a chart-ready HTML report, backed by 96 automated tests
+
 ### [AI Crawler Log Analyzer](https://github.com/kunal-martech/ai-crawler-log-analyzer)
 
 Reads a website's server logs and shows which AI crawlers visit (GPTBot, ClaudeBot, PerplexityBot and more), whether each visit is really from that company, and whether the site is accidentally blocking them.
