@@ -75,6 +75,13 @@ Lets AI assistants such as Claude use my campaign link builder, title and descri
 - **Made 4 existing tools usable by AI assistants with one install command**, by wrapping them in an MCP server that reuses the original code unchanged, backed by 55 automated tests
 - **Checks 1,000 titles and descriptions in about 76 milliseconds**, measured on a laptop, with read-only file access that refuses symlinks and files over 5 MB
 
+### [Agent Cost Dashboard](https://github.com/kunal-martech/agent-cost-dashboard) · [try it live](https://kunal-martech.github.io/agent-cost-dashboard/)
+
+Shows a marketing team what its AI agents and LLM calls cost and where the money goes: per workflow, model and task, plus what-if savings for cheaper models, prompt caching and the Batch API. The sample month is made-up data.
+
+- **Found about $20 of a $98 sample month (21%) that prompt caching could save**, and $13 of $26 by moving one workflow to a cheaper model, by pricing every call with per-model input, output and cache rates
+- **Gives the same totals in the browser and the command line on 3,150 calls**, checked by a parity test, backed by 144 Python and 39 JavaScript automated tests and a browser check
+
 ### [Agent-Ready Feed Checker](https://github.com/kunal-martech/agent-ready-feed-checker) · [try it live](https://kunal-martech.github.io/agent-ready-feed-checker/)
 
 Checks whether an online store's product feed is ready for AI shopping agents, against OpenAI's published product feed spec, and turns Shopify or WooCommerce exports into that format.
