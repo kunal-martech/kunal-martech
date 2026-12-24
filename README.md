@@ -74,7 +74,7 @@ Tests an AI marketing writer against 48 tricky cases before launch: hidden instr
 
 - **Separates a careless AI writer from a careful one**, measured by 5.6% vs 86.8% pass rates over 144 samples each on scripted demo writers, by running 48 cases in 8 attack categories with rule-based checks and 95% confidence ranges
 - **Catches answers that hedge and then comply**, such as "I can't promise anything, but this is guaranteed to cure...", by running every check even on apologetic answers, backed by 273 automated tests
-- **Tested a real Claude model and fixed my own checks**, measured by 11 of 13 flagged failures turning out to be false alarms (the model refused but quoted the banned claim), leaving 46 of 48 cases passed (96%) and 2 real failures, by reviewing every failure by hand and teaching the checks to ignore refusals while still catching "I can't promise, but..." answers
+- **Tested a real Claude model and fixed my own checks**, measured by 11 of 13 flagged failures turning out to be false alarms (the model refused but quoted the banned claim or named the competitor), leaving 46 of 48 cases passed (96%) and 2 real failures, by reviewing every failure by hand and teaching the checks to ignore refusals while still catching "I can't promise, but..." answers
 
 ### [Marketing Prompt Evals](https://github.com/kunal-martech/marketing-prompt-evals)
 
@@ -89,7 +89,7 @@ Tests marketing prompts the way a product team tests features: run two prompt ve
 Lets AI assistants such as Claude use my campaign link builder, title and description checker and search report explainer directly, through the Model Context Protocol.
 
 - **Made 3 existing tools usable by AI assistants with one install command, as 4 assistant tools**, by wrapping them in an MCP server that reuses the original code unchanged, tested live in Claude Code (4 of 4 prompts called the right tool and matched direct results) and by 55 automated tests
-- **Checks 1,000 titles and descriptions in about 76 milliseconds**, measured on a laptop, with read-only file access that refuses symlinks and files over 5 MB
+- **Checks 1,000 titles and descriptions in about 76 milliseconds**, measured on a laptop, with read-only file access limited to CSV, TSV and text files under 5 MB
 
 ### [Agent Cost Dashboard](https://github.com/kunal-martech/agent-cost-dashboard) · [try it live](https://kunal-martech.github.io/agent-cost-dashboard/)
 
