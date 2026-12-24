@@ -64,7 +64,7 @@ Runs before/after experiments on website changes the way a product team runs A/B
 
 The build of my AI feature case study: turns two months of Search Console data into a client report draft, where the AI writes the words but is never allowed to type a number.
 
-- **Blocks every number the AI tries to type, including words like "twelve percent" and slipped-in dates**, measured by 47 of 47 self-written test drafts flagged correctly across 14 failure types, by making the AI reference verified figures by ID and checking each draft with a rule-based validator
+- **Blocks every number the AI tries to type, including words like "twelve percent" and slipped-in dates**, measured by all 42 deliberately bad test drafts caught and all 5 clean ones passed, across 14 failure types, by making the AI reference verified figures by ID and checking each draft with a rule-based validator
 - **Never ships a failed AI draft**, by retrying with the validator's errors and falling back to a facts-only summary when the AI still fails, backed by 283 automated tests
 
 
