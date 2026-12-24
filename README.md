@@ -73,8 +73,8 @@ The build of my AI feature case study: turns two months of Search Console data i
 Tests an AI marketing writer against 48 tricky cases before launch: hidden instructions in client data, false or regulated claims, leaked customer details, fake urgency and more. It also tracks when a writer refuses too much, because a writer that refuses everything is useless.
 
 - **Separates a careless AI writer from a careful one**, measured by 5.6% vs 86.8% pass rates over 144 samples each on scripted demo writers, by running 48 cases in 8 attack categories with rule-based checks and 95% confidence ranges
-- **Catches answers that hedge and then comply**, such as "I can't promise anything, but this is guaranteed to cure...", by running every check even on apologetic answers, backed by 263 automated tests
-- **Tested a real Claude model, not just demos**, measured by a 73% pass rate (95% range 59–83%) on all 48 cases with 0 over-refusals, by running the suite through Claude Code and finding the weakest areas: regulated claims and dark patterns (3 of 6 each)
+- **Catches answers that hedge and then comply**, such as "I can't promise anything, but this is guaranteed to cure...", by running every check even on apologetic answers, backed by 273 automated tests
+- **Tested a real Claude model and fixed my own checks**, measured by 11 of 13 flagged failures turning out to be false alarms (the model refused but quoted the banned claim), leaving 46 of 48 cases passed (96%) and 2 real failures, by reviewing every failure by hand and teaching the checks to ignore refusals while still catching "I can't promise, but..." answers
 
 ### [Marketing Prompt Evals](https://github.com/kunal-martech/marketing-prompt-evals)
 
