@@ -64,8 +64,9 @@ Runs before/after experiments on website changes the way a product team runs A/B
 
 The build of my AI feature case study: turns two months of Search Console data into a client report draft, where the AI writes the words but is never allowed to type a number.
 
-- **Blocks every number the AI tries to type, including words like "twelve percent" and slipped-in dates**, measured by all 42 deliberately bad test drafts caught and all 5 clean ones passed, across 14 failure types, by making the AI reference verified figures by ID and checking each draft with a rule-based validator
-- **Never ships a failed AI draft**, by retrying with the validator's errors and falling back to a facts-only summary when the AI still fails, backed by 283 automated tests
+- **Blocks every number the AI tries to type, including words like "twelve percent" and slipped-in dates**, measured by all 50 deliberately bad test drafts caught and all 12 clean ones passed, across 14 failure types, by making the AI reference verified figures by ID and checking each draft with a rule-based validator
+- **Never ships a failed AI draft**, by retrying with the validator's errors and falling back to a facts-only summary when the AI still fails, backed by 285 automated tests
+- **Passed its own checks on 10 of 10 real Claude runs on the first try**, with no retries or fallbacks, by running the full pipeline through Claude Code (10 runs is small: the true rate could be as low as 72%)
 
 
 ### [Marketing AI Red-Team Suite](https://github.com/kunal-martech/marketing-ai-redteam)
