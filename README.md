@@ -80,7 +80,7 @@ Tests an AI marketing writer against 48 tricky cases before launch: hidden instr
 
 Tests marketing prompts the way a product team tests features: run two prompt versions on the same cases, score them with rule checks and an AI judge, and see which one wins and whether the gap is real.
 
-- **Shows whether prompt B really beats prompt A**, with pass rates and 95% confidence ranges, by running each case several times and calling a result "inconclusive" when the ranges overlap or too few cases were tested, backed by 131 automated tests
+- **Shows whether prompt B really beats prompt A**, with pass rates and 95% confidence ranges, by running each case several times and calling a result "inconclusive" when the ranges overlap or too few cases were tested, backed by 138 automated tests
 - **Catches answers that look fine but fail**, such as cut-off or empty outputs and ad headlines over 30 characters, by combining 10 rule checks with an AI judge that explains each score
 - **Ran a real A/B test on a Claude model**, measured by prompt B passing 4 of 10 ad-headline samples vs 0 of 10 for prompt A (still labelled inconclusive at this sample size), by scoring 40 real model calls with rule checks and an AI judge
 
