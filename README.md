@@ -93,7 +93,7 @@ Reads a website's server logs and shows which AI crawlers visit (GPTBot, ClaudeB
 Checks and drafts llms.txt files, the proposed "map for AI assistants" file, against the latest spec (v2.1), with an honest note that no major AI system has confirmed using it yet.
 
 - **Drafts an llms.txt from a sitemap in one command**, by reading each page politely (2 at a time, obeying robots.txt) and grouping pages by section, for a person to edit
-- **Flags every spec error with a plain-English fix**, in the command line or a paste-only browser page that gives identical results, backed by 91 automated tests
+- **Flags every spec error with a plain-English fix**, in the command line or a paste-only browser page that gives identical results, backed by 108 automated tests including real-browser tests
 
 ### [Snippet Checker](https://github.com/kunal-martech/snippet-checker) · [try it live](https://kunal-martech.github.io/snippet-checker/#demo)
 
