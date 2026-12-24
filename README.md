@@ -51,6 +51,13 @@ A product plan for an LLM feature: an AI writer that turns a month of Search Con
 - **Priced the feature at about $0.07 per approved report**, with a stress case of about $0.42, by building a runnable cost model from per-token prices, retries and an AI judge
 - **Designed the feature so the AI never types a number**, by making it reference verified figures by ID and failing any draft with a raw digit, to be checked by a planned offline set of about 60 test cases
 
+### [AI Search Experiments](https://github.com/kunal-martech/ai-search-experiments)
+
+Runs before/after experiments on website changes the way a product team runs A/B tests: write the success rule and lock it first, compare changed pages against unchanged control pages, then get "ship", "don't ship" or "inconclusive".
+
+- **Kept false "ship" calls rare**, measured by 1 false ship in 200 simulated no-effect experiments (0.5%) at 6 pages per group, by switching to a stricter interval for small samples after a review found the first method too optimistic, and refusing "ship" below 4 pages per group
+- **Makes the rule impossible to quietly change after the fact**, by locking each experiment's rule with a hash and an append-only lock log, and imports AI crawler visits, AI referral traffic and AI answer tracking, backed by 301 automated tests
+
 ## More projects
 
 ### [AI Report Writer](https://github.com/kunal-martech/ai-report-writer)
