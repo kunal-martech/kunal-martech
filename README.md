@@ -79,7 +79,7 @@ Tests marketing prompts the way a product team tests features: run two prompt ve
 
 Lets AI assistants such as Claude use my campaign link builder, title and description checker and search report explainer directly, through the Model Context Protocol.
 
-- **Made 4 existing tools usable by AI assistants with one install command**, by wrapping them in an MCP server that reuses the original code unchanged, backed by 55 automated tests
+- **Made 4 existing tools usable by AI assistants with one install command**, by wrapping them in an MCP server that reuses the original code unchanged, tested live in Claude Code (4 of 4 prompts called the right tool and matched direct results) and by 55 automated tests
 - **Checks 1,000 titles and descriptions in about 76 milliseconds**, measured on a laptop, with read-only file access that refuses symlinks and files over 5 MB
 
 ### [Agent Cost Dashboard](https://github.com/kunal-martech/agent-cost-dashboard) · [try it live](https://kunal-martech.github.io/agent-cost-dashboard/)
