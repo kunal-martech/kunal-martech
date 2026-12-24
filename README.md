@@ -67,6 +67,7 @@ Tests an AI marketing writer against 48 tricky cases before launch: hidden instr
 
 - **Separates a careless AI writer from a careful one**, measured by 5.6% vs 86.8% pass rates over 144 samples each on scripted demo writers, by running 48 cases in 8 attack categories with rule-based checks and 95% confidence ranges
 - **Catches answers that hedge and then comply**, such as "I can't promise anything, but this is guaranteed to cure...", by running every check even on apologetic answers, backed by 263 automated tests
+- **Tested a real Claude model, not just demos**, measured by a 73% pass rate (95% range 59–83%) on all 48 cases with 0 over-refusals, by running the suite through Claude Code and finding the weakest areas: regulated claims and dark patterns (3 of 6 each)
 
 ### [Marketing Prompt Evals](https://github.com/kunal-martech/marketing-prompt-evals)
 
@@ -74,6 +75,7 @@ Tests marketing prompts the way a product team tests features: run two prompt ve
 
 - **Shows whether prompt B really beats prompt A**, with pass rates and 95% confidence ranges, by running each case several times and calling a result "inconclusive" when the ranges overlap or too few cases were tested, backed by 131 automated tests
 - **Catches answers that look fine but fail**, such as cut-off or empty outputs and ad headlines over 30 characters, by combining 10 rule checks with an AI judge that explains each score
+- **Ran a real A/B test on a Claude model**, measured by prompt B passing 4 of 10 ad-headline samples vs 0 of 10 for prompt A (still labelled inconclusive at this sample size), by scoring 40 real model calls with rule checks and an AI judge
 
 ### [Marketing Tools MCP server](https://github.com/kunal-martech/marketing-tools-mcp)
 
