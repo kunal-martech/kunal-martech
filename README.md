@@ -85,7 +85,7 @@ Asks an AI model the questions buyers ask in your category, several times each, 
 
 Reads a website's server logs and shows which AI crawlers visit (GPTBot, ClaudeBot, PerplexityBot and more), whether each visit is really from that company, and whether the site is accidentally blocking them.
 
-- **Separates real AI crawlers from fakes**, by checking each visitor against the official IP lists that 7 AI and search companies publish, with 16 crawlers checked against vendor docs and 74 automated tests
+- **Separates real AI crawlers from fakes**, by checking each visitor against the official IP lists AI and search companies publish, with 20 crawlers from 8 companies checked against vendor docs and 90 automated tests
 - **Reads a 1-million-line log in about 27 to 36 seconds using about 20 to 31 MB of memory**, measured on a laptop, by reading line by line so large logs never fill memory
 
 ### [llms.txt Kit](https://github.com/kunal-martech/llms-txt-kit) · [try it live](https://kunal-martech.github.io/llms-txt-kit/)
