@@ -111,6 +111,7 @@ Checks whether an online store's product feed is ready for AI shopping agents, a
 Asks an AI model the questions buyers ask in your category, several times each, and tracks how often your brand is mentioned versus competitors, where it ranks, and whether your website is cited, run after run.
 
 - **Reports a change only when it is bigger than the noise**, such as a sample drop from 73% to 33% mention rate over 15 answers correctly labelled "not distinguishable at this sample size", by putting 95% confidence ranges on every rate and comparing them between runs
+- **Kept a real model's run-to-run noise from looking like a trend**, measured by a tracked brand's mention rate moving from 32% to 40% between two identical 25-answer runs on running-shoe questions and the tool correctly calling it "not distinguishable at this sample size", by running real Claude answers through the same 95% ranges
 - **Tracks mention rate, first position, share of voice and citation rate per question**, in Markdown, CSV and a chart-ready HTML report, backed by 141 automated tests
 
 ### [AI Crawler Log Analyzer](https://github.com/kunal-martech/ai-crawler-log-analyzer)
