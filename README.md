@@ -48,8 +48,8 @@ A product teardown of Google Search Console for agencies that manage many client
 
 A product plan for an LLM feature: an AI writer that turns a month of Search Console and GA4 numbers into a client report, with a PRD, evals, guardrails, unit economics, launch metrics and a decision log. Nothing here is launched; every target is labelled as an assumption.
 
-- **Priced the feature at about $0.07 per approved report**, with a 6.2x stress case, by building a runnable cost model from per-token prices, retries and an AI judge
-- **Designed the feature so the AI never types a number**, by making it reference verified figures by ID and failing any draft with a raw digit, checked by an offline set of 60 test cases
+- **Priced the feature at about $0.07 per approved report**, with a stress case of about $0.42, by building a runnable cost model from per-token prices, retries and an AI judge
+- **Designed the feature so the AI never types a number**, by making it reference verified figures by ID and failing any draft with a raw digit, to be checked by a planned offline set of about 60 test cases
 
 ## More projects
 
@@ -58,7 +58,7 @@ A product plan for an LLM feature: an AI writer that turns a month of Search Con
 Tests marketing prompts the way a product team tests features: run two prompt versions on the same cases, score them with rule checks and an AI judge, and see which one wins and whether the gap is real.
 
 - **Shows whether prompt B really beats prompt A**, with pass rates and 95% confidence ranges, by running each case several times and calling a result "inconclusive" when the ranges overlap, backed by 90 automated tests
-- **Catches answers that look fine but fail**, such as cut-off or empty outputs and ad headlines over 30 characters, by combining 8 rule checks with an AI judge that explains each score
+- **Catches answers that look fine but fail**, such as cut-off or empty outputs and ad headlines over 30 characters, by combining 10 rule checks with an AI judge that explains each score
 
 ### [Marketing Tools MCP server](https://github.com/kunal-martech/marketing-tools-mcp)
 
@@ -86,7 +86,7 @@ Asks an AI model the questions buyers ask in your category, several times each, 
 Reads a website's server logs and shows which AI crawlers visit (GPTBot, ClaudeBot, PerplexityBot and more), whether each visit is really from that company, and whether the site is accidentally blocking them.
 
 - **Separates real AI crawlers from fakes**, by checking each visitor against the official IP lists that 7 AI and search companies publish, with 16 crawlers checked against vendor docs and 74 automated tests
-- **Reads a 1-million-line log in about 16 to 36 seconds using about 20 to 31 MB of memory**, measured on a laptop, by reading line by line so large logs never fill memory
+- **Reads a 1-million-line log in about 27 to 36 seconds using about 20 to 31 MB of memory**, measured on a laptop, by reading line by line so large logs never fill memory
 
 ### [llms.txt Kit](https://github.com/kunal-martech/llms-txt-kit) · [try it live](https://kunal-martech.github.io/llms-txt-kit/)
 
