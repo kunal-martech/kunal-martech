@@ -53,6 +53,14 @@ A product plan for an LLM feature: an AI writer that turns a month of Search Con
 
 ## More projects
 
+### [AI Report Writer](https://github.com/kunal-martech/ai-report-writer)
+
+The build of my AI feature case study: turns two months of Search Console data into a client report draft, where the AI writes the words but is never allowed to type a number.
+
+- **Blocks every number the AI tries to type, including words like "twelve percent" and slipped-in dates**, measured by 47 of 47 self-written test drafts flagged correctly across 14 failure types, by making the AI reference verified figures by ID and checking each draft with a rule-based validator
+- **Never ships a failed AI draft**, by retrying with the validator's errors and falling back to a facts-only summary when the AI still fails, backed by 283 automated tests
+
+
 ### [Marketing Prompt Evals](https://github.com/kunal-martech/marketing-prompt-evals)
 
 Tests marketing prompts the way a product team tests features: run two prompt versions on the same cases, score them with rule checks and an AI judge, and see which one wins and whether the gap is real.
