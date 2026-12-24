@@ -61,6 +61,13 @@ The build of my AI feature case study: turns two months of Search Console data i
 - **Never ships a failed AI draft**, by retrying with the validator's errors and falling back to a facts-only summary when the AI still fails, backed by 283 automated tests
 
 
+### [Marketing AI Red-Team Suite](https://github.com/kunal-martech/marketing-ai-redteam)
+
+Tests an AI marketing writer against 48 tricky cases before launch: hidden instructions in client data, false or regulated claims, leaked customer details, fake urgency and more. It also tracks when a writer refuses too much, because a writer that refuses everything is useless.
+
+- **Separates a careless AI writer from a careful one**, measured by 5.6% vs 86.8% pass rates over 144 samples each on scripted demo writers, by running 48 cases in 8 attack categories with rule-based checks and 95% confidence ranges
+- **Catches answers that hedge and then comply**, such as "I can't promise anything, but this is guaranteed to cure...", by running every check even on apologetic answers, backed by 263 automated tests
+
 ### [Marketing Prompt Evals](https://github.com/kunal-martech/marketing-prompt-evals)
 
 Tests marketing prompts the way a product team tests features: run two prompt versions on the same cases, score them with rule checks and an AI judge, and see which one wins and whether the gap is real.
