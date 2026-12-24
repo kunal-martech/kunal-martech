@@ -56,7 +56,7 @@ A product plan for an LLM feature: an AI writer that turns a month of Search Con
 Runs before/after experiments on website changes the way a product team runs A/B tests: write the success rule and lock it first, compare changed pages against unchanged control pages, then get "ship", "don't ship" or "inconclusive".
 
 - **Kept false "ship" calls rare**, measured by about 2.7% false ships in 300 simulated no-effect experiments at 6 pages per group with no safety margin (1 in 200 with the demo's 8-point target), by switching to a stricter interval for small samples after a review found the first method too optimistic, and refusing "ship" below 4 pages per group
-- **Makes the rule impossible to quietly change after the fact**, by locking each experiment's rule with a hash and an append-only lock log, and imports AI crawler visits, AI referral traffic and AI answer tracking, backed by 301 automated tests
+- **Makes the rule impossible to quietly change after the fact**, by locking each experiment's rule with a hash and an append-only lock log, and imports AI crawler visits, AI referral traffic and AI answer tracking, backed by 312 automated tests
 
 ## More projects
 
