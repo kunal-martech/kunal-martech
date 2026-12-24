@@ -67,6 +67,13 @@ Lets AI assistants such as Claude use my campaign link builder, title and descri
 - **Made 4 existing tools usable by AI assistants with one install command**, by wrapping them in an MCP server that reuses the original code unchanged, backed by 55 automated tests
 - **Checks 1,000 titles and descriptions in about 76 milliseconds**, measured on a laptop, with read-only file access that refuses symlinks and files over 5 MB
 
+### [Agent-Ready Feed Checker](https://github.com/kunal-martech/agent-ready-feed-checker) · [try it live](https://kunal-martech.github.io/agent-ready-feed-checker/)
+
+Checks whether an online store's product feed is ready for AI shopping agents, against OpenAI's published product feed spec, and turns Shopify or WooCommerce exports into that format.
+
+- **Checks 10,000 products in about 0.3 seconds, entirely in the browser**, measured on a laptop, by running one pass that reads, maps and checks each row, so store data never leaves the computer
+- **Turns every spec problem into a plain-English fix list**, grouped by issue with links to the exact spec section, backed by 124 automated tests and a browser click-through test
+
 ### [AI Brand Tracker](https://github.com/kunal-martech/ai-brand-tracker)
 
 Asks an AI model the questions buyers ask in your category, several times each, and tracks how often your brand is mentioned versus competitors, where it ranks, and whether your website is cited, run after run.
