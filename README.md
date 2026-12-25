@@ -83,7 +83,7 @@ Tests marketing prompts the way a product team tests features: run two prompt ve
 
 - **Shows whether prompt B really beats prompt A**, with pass rates and 95% confidence ranges, by running each case several times and calling a result "inconclusive" when the ranges overlap or too few cases were tested, backed by 138 automated tests
 - **Catches answers that look fine but fail**, such as cut-off or empty outputs and ad headlines over 30 characters, by combining 10 rule checks with an AI judge that explains each score
-- **Ran a real A/B test on a Claude model**, measured by prompt B passing 4 of 10 ad-headline samples vs 0 of 10 for prompt A (still labelled inconclusive at this sample size), by scoring 40 real model calls with rule checks and an AI judge
+- **Ran a real A/B test on a Claude model and got a clear answer**, measured by prompt B passing 18 of 25 ad-headline samples (72%, 95% range 52–86%) vs 0 of 25 for prompt A, with the 30-character limit (88% vs 16%) and brand voice (84% vs 4%) driving the gap, by scoring 100 real model calls with rule checks and an AI judge after a smaller 10-sample run had been correctly labelled inconclusive
 
 ### [Marketing Tools MCP server](https://github.com/kunal-martech/marketing-tools-mcp)
 
