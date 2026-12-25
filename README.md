@@ -58,7 +58,56 @@ Runs before/after experiments on website changes the way a product team runs A/B
 - **Kept false "ship" calls rare**, measured by about 2.7% false ships in 300 simulated no-effect experiments at 6 pages per group with no safety margin (1 in 200 with the demo's 8-point target), by switching to a stricter interval for small samples after a review found the first method too optimistic, and refusing "ship" below 4 pages per group
 - **Makes the rule impossible to quietly change after the fact**, by locking each experiment's rule with a hash and an append-only lock log, and imports AI crawler visits, AI referral traffic and AI answer tracking, backed by 312 automated tests
 
+### [North Star Metric Tree](https://github.com/kunal-martech/north-star-metric-tree)
+
+Define your north-star metric as a tree of input metrics, ask "why did it move this week?" and get an exact, fair split of the change across the drivers, plus a list of tracked metrics that drive nothing. Sample data is synthetic.
+
+- **Splits a weekly drop into driver-by-driver shares that always add up to the real change**, measured by a largest gap of 1.74e-14 (rounding error) across 200 synthetic scenarios, by using exact Shapley values, a fair-credit method that averages each metric's effect over every order of change
+- **Ranked the planted driver first in 195 of 200 synthetic scenarios (97.5%) and in the top 3 in all 200**, by scoring each input metric's real contribution; the 5 misses were small-channel shocks of 12-16% drowned out by 3% noise on a shared metric, backed by 100 automated tests
+
+### [Experiment Sizer](https://github.com/kunal-martech/experiment-sizer)
+
+Plans an A/B test before launch: how many visitors and days you need, the smallest lift you can detect, and how much early "peeking" inflates false wins. Every formula is checked by simulation on synthetic data.
+
+- **Showed that checking a test daily for 14 days raises false wins from 5.0% to 23.2%**, measured in 2,000 simulated no-effect tests (10% baseline, 2,000 visitors a day, synthetic data), by simulating daily peeking; a correction across the daily looks brought it back to 2.5%
+- **Sample sizes hit 79.3% to 82.0% measured power against an 80% target**, measured across 4 synthetic scenarios of 2,000 simulated tests each, by checking every formula by simulation, backed by 114 automated tests
+
+### [PRD Quality Checker](https://github.com/kunal-martech/prd-quality-checker)
+
+A linter for product requirement documents: flags missing sections, success metrics without numbers, vague or untestable requirements and, for AI features, missing eval, fallback and cost plans.
+
+- **Flagged vague or untestable requirement lines with 85.7% precision and 83.3% recall on 49 lines it had not seen**, measured on lines a QA reviewer wrote (30 right flags, 5 wrong, 6 missed), by using rule-based checks for vague words, missing numbers and missing AI-feature sections; the rules were fixed after seeing those lines (before the fixes: 71.4% and 55.6%), so treat it as tuned-in
+- **Ranked 6 synthetic sample PRDs in the expected best-to-worst order (scores 99 down to 24)**, by scoring each PRD against the rules in about 0.3 ms, backed by 136 automated tests; the labelled sets are small and hand-written
+
 ## More projects
+
+### [LLM Judge Audit](https://github.com/kunal-martech/llm-judge-audit)
+
+Checks an AI grader before you trust its scores: tests for position, length, repeat-score, self-preference and rubric-wording bias with no human-scored data. Demo judges are scripts and the data is synthetic.
+
+- **Raised no false alarms on a noisy but fair scripted judge for position, length, self-preference and rubric bias**, measured by 0 of 200 seeds each on synthetic data, by judging every pair twice in swapped order and subtracting re-score noise; the repeat-score test did flag that judge in 200 of 200, correctly, because that test measures noise
+- **Recovered a scripted biased judge's planted position bias**, measured by a flip rate of 0.32 (95% range 0.23 to 0.42) against 0.30 planted, backed by 175 automated tests; a 10-pair run on a real model was too small to conclude anything and was labelled "not enough data"
+
+### [Model Routing Simulator](https://github.com/kunal-martech/model-routing-simulator)
+
+Simulates six ways of sending AI tasks to small, mid or large models and shows each one's cost and quality, plus how the savings shrink when your quality check is unreliable. All quality numbers are assumptions on synthetic tasks.
+
+- **Matched always-largest quality (96.8% vs 96.0%) at 27.6% of its cost**, measured on 300 synthetic tasks with assumed quality numbers, by trying the small model first and moving up only when a quality check fails; this assumes tiers fail independently, which flatters it, so read it as "matched", not "beat"
+- **Stayed within 2 points of always-largest at about a third of the cost, unless failures are highly correlated**, measured by sweeping failure correlation from 0 to 1 (2.5 points behind at 0.9, still about 3x cheaper), backed by 169 automated tests
+
+### [RAG FAQ Faithfulness](https://github.com/kunal-martech/rag-faq-faithfulness)
+
+Checks whether an AI help-bot's FAQ answers are backed by the brand's own help pages, flagging made-up prices, wrong delivery times, invented policies and confident answers to questions the pages do not cover. One fictional brand, synthetic data.
+
+- **Caught 24 of 25 unfaithful answers with 1 false alarm on 15 faithful ones (precision 0.96, recall 0.96)**, measured on 40 held-out synthetic answers, by rule-based checks with no AI needed; some rules were written after seeing those answers, so treat it as optimistic
+- **Caught 11 of 11 unfaithful answers on a 15-answer adversarial set, which is an upper bound only**, because the same author wrote both the rules and the set, backed by 206 automated tests
+
+### [AI Feature Analytics](https://github.com/kunal-martech/ai-feature-analytics)
+
+A tracking plan and analyzer for an AI writing feature: acceptance, edits, regenerations, cost per accepted draft, latency and repeat use, comparing two versions and warning when an overall win hides losses. Sample data is synthetic.
+
+- **Cut false "wins" on a lopsided rollout from 45 of 50 to 1 of 50 synthetic no-effect datasets**, by judging both versions on the same customer mix (a mix-adjusted difference), so a mix shift alone never counts as a win
+- **Showed a headline +7.7 point win was really -3.5 points on an equal customer mix, with losses in 2 of 3 segments**, in a synthetic sample, with the verdict "Cannot conclude", backed by 183 automated tests; the adjustment costs power (a true 3-point loss was found in 27 of 50 runs)
 
 ### [AI Report Writer](https://github.com/kunal-martech/ai-report-writer)
 
